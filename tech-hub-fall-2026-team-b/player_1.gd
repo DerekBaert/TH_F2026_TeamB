@@ -4,7 +4,6 @@ extends CharacterBody2D
 @export var acceleration = 50
 @export var jump_speed = -1000
 @export var gravity = 2000
-@onready var animations: AnimatedSprite2D = $AnimatedSprite2D
 
 enum State{IDLE, WALK, JUMP, DOWN}
 var current_state: State = State.IDLE
@@ -15,7 +14,7 @@ func _physics_process(delta: float) -> void:
 	handle_input()
 	update_movement(delta)
 	update_states()
-	update_animation()
+	#update_animation()
 	move_and_slide()
 
 func handle_input() -> void:
@@ -62,12 +61,12 @@ func update_states() -> void:
 			else:
 				current_state = State.WALK
 
-func update_animation() -> void:
-	if velocity.x != 0:
-		animations.scale.x = sign(velocity.x)
+#func update_animation() -> void:
+	#if velocity.x != 0:
+		#animations.scale.x = sign(velocity.x)
 		
-	match current_state:
-		State.IDLE: animations.play("idle")
-		State.WALK: animations.play("walk")
-		State.JUMP: animations.play("jump")
-		State.DOWN: animations.play("down")
+	#match current_state:
+		#State.IDLE: animations.play("idle")
+		#State.WALK: animations.play("walk")
+		#State.JUMP: animations.play("jump")
+		#State.DOWN: animations.play("down")
