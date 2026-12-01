@@ -67,6 +67,7 @@ text = "Game over"
 horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="DeathScreen/VBoxContainer" unique_id=853784070]
+process_mode = 3
 layout_mode = 2
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
@@ -77,6 +78,7 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_owtx6")
 text = "Retry"
 
 [node name="Button2" type="Button" parent="DeathScreen/VBoxContainer" unique_id=1239429113]
+process_mode = 3
 layout_mode = 2
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
@@ -85,3 +87,6 @@ theme_override_fonts/font = ExtResource("1_owtx6")
 theme_override_font_sizes/font_size = 53
 theme_override_styles/normal = SubResource("StyleBoxFlat_owtx6")
 text = "Quit"
+
+[connection signal="pressed" from="DeathScreen/VBoxContainer/Button" to="DeathScreen" method="_on_button_pressed"]
+[connection signal="pressed" from="DeathScreen/VBoxContainer/Button2" to="DeathScreen" method="_on_button_2_pressed"]
