@@ -4,14 +4,16 @@
 [ext_resource type="PackedScene" uid="uid://l1tkpso8ihsc" path="res://player1.tscn" id="1_iwpey"]
 [ext_resource type="PackedScene" uid="uid://dw2unhagx4m7y" path="res://Platform.tscn" id="2_g4qto"]
 [ext_resource type="PackedScene" uid="uid://by626866erlfs" path="res://Pause_menu.tscn" id="4_61od6"]
+[ext_resource type="PackedScene" uid="uid://cmv213kqbiroe" path="res://enemyscenewalk.tscn" id="5_6mfv6"]
 
 [node name="Main" type="Node2D" unique_id=58158459]
 script = ExtResource("1_hr5et")
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=478881183]
-offset_top = -1162.0
-offset_right = 3012.0693
-offset_bottom = 1163.0
+offset_left = 11.0
+offset_top = -1140.0
+offset_right = 3023.0693
+offset_bottom = 1185.0
 scale = Vector2(2.3199997, 1)
 size_flags_horizontal = 4
 size_flags_vertical = 4
@@ -56,6 +58,12 @@ scale = Vector2(0.44232672, 5.9495316)
 
 [node name="Control" parent="." unique_id=2082999693 instance=ExtResource("4_61od6")]
 
+[node name="EnemyScene" parent="." unique_id=895147716 instance=ExtResource("5_6mfv6")]
+position = Vector2(1665, 495)
+
 [node name="StaticBody2D9" parent="." unique_id=1747734797 instance=ExtResource("2_g4qto")]
 position = Vector2(3972, 1110.0001)
 scale = Vector2(12.000002, 1.2799988)
+
+[node name="EnemyScene2" parent="." unique_id=949025591 instance=ExtResource("5_6mfv6")]
+position = Vector2(2821, 911)
