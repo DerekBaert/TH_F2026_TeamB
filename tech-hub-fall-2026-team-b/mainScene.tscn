@@ -65,5 +65,5 @@ position = Vector2(1665, 495)
 position = Vector2(3972, 1110.0001)
 scale = Vector2(12.000002, 1.2799988)
 
-[node name="EnemyScene2" parent="." unique_id=949025591 instance=ExtResource("5_6mfv6")]
-position = Vector2(2821, 911)
+[node name="EnemySceneWalk" parent="." unique_id=130294346 instance=ExtResource("5_6mfv6")]
+position = Vector2(2811, 918)
