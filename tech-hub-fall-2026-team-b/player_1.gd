@@ -4,8 +4,9 @@ extends CharacterBody2D
 @export var acceleration = 50
 @export var jump_speed = -1000
 @export var gravity = 2000
+@export var animations: CharacterBody2D
 
-enum State{IDLE, WALK, JUMP, DOWN}
+enum State{IDLE, WALK_RIGHT, WALK_LEFT, JUMP, DOWN}
 var current_state: State = State.IDLE
 
 var air_jumps = 1
@@ -14,7 +15,7 @@ func _physics_process(delta: float) -> void:
 	handle_input()
 	update_movement(delta)
 	update_states()
-	#update_animation()
+	update_animation()
 	move_and_slide()
 
 func handle_input() -> void:
@@ -43,10 +44,11 @@ func update_movement(delta: float) -> void:
 
 func update_states() -> void:
 	match current_state:
-		State.IDLE when velocity.x != 0:
-			current_state = State.WALK
-			
-		State.WALK:
+		State.IDLE when velocity.x > 0:
+			current_state = State.WALK_RIGHT
+		State.IDLE when velocity.x < 0:
+			current_state = State.WALK_LEFT
+		State.WALK_RIGHT or State.WALK_LEFT:
 			if velocity.x == 0:
 				current_state = State.IDLE
 			if not is_on_floor() && velocity.y > 0:
@@ -54,19 +56,26 @@ func update_states() -> void:
  				
 		State.JUMP when velocity.y > 0:
 			current_state = State.DOWN
+		State.JUMP when velocity.y > 0:
+			current_state = State.DOWN
 			
 		State.DOWN when is_on_floor():
 			if velocity.x == 0:
 				current_state = State.IDLE
-			else:
-				current_state = State.WALK
+			#else:
+				#current_state = State.WALK_RIGHT 
+		State.DOWN when is_on_floor():
+			if velocity.x == 0:
+				current_state = State.IDLE
+	
 
-#func update_animation() -> void:
-	#if velocity.x != 0:
-		#animations.scale.x = sign(velocity.x)
-		
-	#match current_state:
-		#State.IDLE: animations.play("idle")
-		#State.WALK: animations.play("walk")
-		#State.JUMP: animations.play("jump")
-		#State.DOWN: animations.play("down")
+func update_animation() -> void:
+	if velocity.x != 0:
+		animations.scale.x = sign(velocity.x)
+	
+	match current_state:
+		State.IDLE: animations.play("idle")
+		State.WALK_RIGHT: animations.play("walk right")
+		State.WALK_LEFT: animations.play("walk left")
+		State.JUMP: animations.play("jump")
+		State.DOWN: animations.play ("down")
