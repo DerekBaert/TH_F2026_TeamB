@@ -75,8 +75,8 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("7_iifsr")
 }],
-"loop": 1,
-"name": &"down",
+"loop": 2,
+"name": &"down right",
 "speed": 8.0
 }, {
 "frames": [{
@@ -158,7 +158,7 @@ animations = [{
 "texture": ExtResource("28_5xd74")
 }],
 "loop": 1,
-"name": &"idle",
+"name": &"idle right",
 "speed": 11.0
 }, {
 "frames": [{
@@ -184,7 +184,7 @@ animations = [{
 "texture": ExtResource("34_2rlmj")
 }],
 "loop": 2,
-"name": &"jump",
+"name": &"jump right",
 "speed": 8.0
 }, {
 "frames": [{
@@ -251,7 +251,7 @@ shape = SubResource("RectangleShape2D_s33xd")
 position = Vector2(-55.999996, -44)
 scale = Vector2(0.44, 0.44)
 sprite_frames = SubResource("SpriteFrames_73gdl")
-animation = &"down"
+animation = &"idle right"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1661089027]
 position = Vector2(0, 541)

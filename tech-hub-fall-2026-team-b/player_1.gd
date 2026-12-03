@@ -49,17 +49,17 @@ func update_states() -> void:
 			current_state = State.WALK_RIGHT
 		State.IDLE when velocity.x < 0:
 			current_state = State.WALK_LEFT
-		State.WALK_RIGHT or State.WALK_LEFT:
-			if velocity.x == 0:
-				current_state = State.IDLE
-			if not is_on_floor() && velocity.y > 0:
-				current_state = State.DOWN
- 				
+		
+		State.WALK_RIGHT when velocity.x == 0:
+			current_state = State.IDLE
+		State.WALK_LEFT when velocity.x == 0:
+			current_state = State.IDLE ##change this when idle to the left comes out
+ 		
 		State.JUMP when velocity.y > 0:
 			current_state = State.DOWN
-		State.JUMP when velocity.y > 0:
-			current_state = State.DOWN
-			
+		#State.JUMP when velocity.x < 0: ENABLE WHEN LEFT JUMP COMES OUT
+			#current_state = State.JUMP_LEFT
+		
 		State.DOWN when is_on_floor():
 			if velocity.x == 0:
 				current_state = State.IDLE
