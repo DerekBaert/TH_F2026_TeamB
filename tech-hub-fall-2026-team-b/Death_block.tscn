@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ssyss6rfe5bc"]
 
-[ext_resource type="Script" uid="uid://bva1ncsmnab03" path="res://death_block2.gd" id="1_40v15"]
+[ext_resource type="Script" uid="uid://cpnonkhaeq3ed" path="res://death_block.gd" id="1_40v15"]
 [ext_resource type="Texture2D" uid="uid://iwoclsrj47jh" path="res://yellow-triangle-geometric-shape-vector_53876-175072.png" id="1_u4t4y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nvc0l"]
@@ -19,9 +19,8 @@ scale = Vector2(0.52162164, 0.8378378)
 texture = ExtResource("1_u4t4y")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=2120276469]
-position = Vector2(-1, 63)
+position = Vector2(0, 63)
 shape = SubResource("RectangleShape2D_nvc0l")
-disabled = true
 
 [node name="Area2D" type="Area2D" parent="StaticBody2D" unique_id=1592496371]
 
@@ -29,4 +28,4 @@ disabled = true
 position = Vector2(0, 62.5)
 shape = SubResource("RectangleShape2D_38mah")
 
-[connection signal="body_entered" from="StaticBody2D/Area2D" to="." method="_on_area_2d_body_entered"]
+[connection signal="area_entered" from="StaticBody2D/Area2D" to="." method="_on_area_2d_area_entered"]
