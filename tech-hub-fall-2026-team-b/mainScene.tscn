@@ -91,3 +91,7 @@ scale = Vector2(0.31999022, 7.600001)
 [node name="StaticBody2D12" parent="." unique_id=538430469 instance=ExtResource("2_g4qto")]
 position = Vector2(3964.9998, 118)
 scale = Vector2(0.31999022, 8.839999)
+
+[node name="StaticBody2D13" parent="." unique_id=1662745061 instance=ExtResource("2_g4qto")]
+position = Vector2(3817, 724)
+scale = Vector2(1.24, 0.32)
