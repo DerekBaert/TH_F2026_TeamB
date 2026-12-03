@@ -85,3 +85,6 @@ theme_override_fonts/font = ExtResource("1_owtx6")
 theme_override_font_sizes/font_size = 53
 theme_override_styles/normal = SubResource("StyleBoxFlat_owtx6")
 text = "Quit"
+
+[connection signal="pressed" from="DeathScreen/VBoxContainer/Button" to="DeathScreen" method="_on_button_pressed"]
+[connection signal="pressed" from="DeathScreen/VBoxContainer/Button2" to="DeathScreen" method="_on_button_2_pressed"]
