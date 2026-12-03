@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://k1fnyskiam22"]
+
+[ext_resource type="Texture2D" uid="uid://c7hutasyrcims" path="res://JackPlacehold/Bench.png" id="1_3f1fh"]
+[ext_resource type="Script" uid="uid://cdn28sudtdmui" path="res://bench.gd" id="1_yj3it"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78lru"]
+size = Vector2(204, 89)
+
+[node name="Bench" type="Area2D" unique_id=1162495787]
+script = ExtResource("1_yj3it")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=893070606]
+texture = ExtResource("1_3f1fh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=479517202]
+position = Vector2(-13, 2.5)
+shape = SubResource("RectangleShape2D_78lru")
+
+[connection signal="on_bench_body_entered" from="." to="." method="_on_on_bench_body_entered"]

@@ -1,0 +1,65 @@
+[gd_scene format=3 uid="uid://kubrtch4kf6r"]
+
+[ext_resource type="Script" uid="uid://dy2pil80pw6o4" path="res://victoryscript.gd" id="1_rbj82"]
+
+[node name="VictoryScreen" type="Control" unique_id=2105290766]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rbj82")
+
+[node name="Panel" type="Panel" parent="." unique_id=875088444]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.99700004
+offset_bottom = 0.23999023
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=805679572]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.32200003
+anchor_top = 0.178
+anchor_right = 0.591
+anchor_bottom = 0.30800003
+offset_left = -12.240051
+offset_top = -16.240005
+offset_right = 18.279907
+offset_bottom = 18.359955
+theme_override_font_sizes/normal_font_size = 47
+text = "you win"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Button" type="Button" parent="." unique_id=1349439411]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.372
+anchor_top = 0.5
+anchor_right = 0.52900004
+anchor_bottom = 0.59400004
+offset_left = 36.76001
+offset_top = 9.0
+offset_right = 37.319946
+offset_bottom = 11.47998
+theme_override_font_sizes/font_size = 25
+text = "Run it Back?"
+
+[node name="Button2" type="Button" parent="." unique_id=899209474]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.377
+anchor_top = 0.73
+anchor_right = 0.577
+anchor_bottom = 0.80500007
+offset_left = 25.159973
+offset_top = 13.599976
+offset_right = -1.8400879
+offset_bottom = 20.599915
+text = "Back to Menu"
+
+[connection signal="pressed" from="Button" to="." method="on_run_it_back_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_back_to_menu_pressed"]

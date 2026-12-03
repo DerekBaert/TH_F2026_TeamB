@@ -4,7 +4,7 @@ extends CharacterBody2D
 @export var acceleration = 50
 @export var jump_speed = -1000
 @export var gravity = 2000
-@onready var animations: AnimatedSprite2D = $AnimatedSprite2D
+@export var animations: CharacterBody2D
 
 enum State{IDLE, WALK_RIGHT, WALK_LEFT, JUMP, DOWN}
 var current_state: State = State.IDLE
@@ -71,8 +71,8 @@ func update_states() -> void:
 	
 
 func update_animation() -> void:
-	#if velocity.x != 0:
-	#	animations.scale.x = sign(velocity.x)
+	if velocity.x != 0:
+		animations.scale.x = sign(velocity.x)
 	
 	match current_state:
 		State.IDLE: animations.play("idle")
