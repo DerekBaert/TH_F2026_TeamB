@@ -183,7 +183,7 @@ animations = [{
 "duration": 1.0,
 "texture": ExtResource("34_2rlmj")
 }],
-"loop": 1,
+"loop": 2,
 "name": &"jump",
 "speed": 8.0
 }, {
@@ -248,10 +248,10 @@ scale = Vector2(15.61, 15.61)
 shape = SubResource("RectangleShape2D_s33xd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2108369409]
-position = Vector2(-102, -168.99998)
-scale = Vector2(0.7, 0.7)
+position = Vector2(-55.999996, -44)
+scale = Vector2(0.44, 0.44)
 sprite_frames = SubResource("SpriteFrames_73gdl")
-animation = &"walk right"
+animation = &"down"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1661089027]
 position = Vector2(0, 541)
