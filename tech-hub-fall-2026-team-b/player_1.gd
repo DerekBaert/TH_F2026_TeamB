@@ -6,8 +6,8 @@ extends CharacterBody2D
 @export var gravity = 2000
 @onready var animations: AnimatedSprite2D = $AnimatedSprite2D
 
-enum State{IDLE, WALK_RIGHT, WALK_LEFT, JUMP, DOWN}
-var current_state: State = State.IDLE
+enum State{IDLE_RIGHT, WALK_RIGHT, WALK_LEFT, JUMP_RIGHT, DOWN_RIGHT}
+var current_state: State = State.IDLE_RIGHT
 
 var air_jumps = 1
 
@@ -22,11 +22,11 @@ func handle_input() -> void:
 	if Global.canPlay:
 		if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 			velocity.y = jump_speed
-			current_state = State.JUMP
+			current_state = State.JUMP_RIGHT
 			
 		if Input.is_action_just_pressed("ui_accept") and not is_on_floor() and air_jumps != 0:
 			velocity.y = jump_speed
-			current_state = State.JUMP
+			current_state = State.JUMP_RIGHT
 			air_jumps = air_jumps - 1
 			
 		var direction = Input.get_axis("ui_left", "ui_right")
@@ -45,29 +45,29 @@ func update_movement(delta: float) -> void:
 
 func update_states() -> void:
 	match current_state:
-		State.IDLE when velocity.x > 0:
+		State.IDLE_RIGHT when velocity.x > 0:
 			current_state = State.WALK_RIGHT
-		State.IDLE when velocity.x < 0:
+		State.IDLE_RIGHT when velocity.x < 0:
 			current_state = State.WALK_LEFT
 		
 		State.WALK_RIGHT when velocity.x == 0:
-			current_state = State.IDLE
+			current_state = State.IDLE_RIGHT
 		State.WALK_LEFT when velocity.x == 0:
-			current_state = State.IDLE ##change this when idle to the left comes out
+			current_state = State.IDLE_RIGHT ##change this when idle to the left comes out
  		
-		State.JUMP when velocity.y > 0:
-			current_state = State.DOWN
+		State.JUMP_RIGHT when velocity.y > 0:
+			current_state = State.DOWN_RIGHT
 		#State.JUMP when velocity.x < 0: ENABLE WHEN LEFT JUMP COMES OUT
 			#current_state = State.JUMP_LEFT
 		
-		State.DOWN when is_on_floor():
+		State.DOWN_RIGHT when is_on_floor():
 			if velocity.x == 0:
-				current_state = State.IDLE
-			#else:
-				#current_state = State.WALK_RIGHT 
-		State.DOWN when is_on_floor():
+				current_state = State.IDLE_RIGHT
+			else:
+				current_state = State.WALK_RIGHT 
+		State.DOWN_RIGHT when is_on_floor():
 			if velocity.x == 0:
-				current_state = State.IDLE
+				current_state = State.IDLE_RIGHT
 	
 
 func update_animation() -> void:
@@ -75,8 +75,8 @@ func update_animation() -> void:
 	#	animations.scale.x = sign(velocity.x)
 	
 	match current_state:
-		State.IDLE: animations.play("idle")
+		State.IDLE_RIGHT: animations.play("idle right")
 		State.WALK_RIGHT: animations.play("walk right")
 		State.WALK_LEFT: animations.play("walk left")
-		State.JUMP: animations.play("jump")
-		State.DOWN: animations.play ("down")
+		State.JUMP_RIGHT: animations.play("jump right")
+		State.DOWN_RIGHT: animations.play ("down right")

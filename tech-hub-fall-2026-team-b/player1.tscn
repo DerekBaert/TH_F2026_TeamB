@@ -251,7 +251,7 @@ shape = SubResource("RectangleShape2D_s33xd")
 position = Vector2(-55.999996, -44)
 scale = Vector2(0.44, 0.44)
 sprite_frames = SubResource("SpriteFrames_73gdl")
-animation = &"idle right"
+animation = &"down right"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1661089027]
 position = Vector2(0, 541)
