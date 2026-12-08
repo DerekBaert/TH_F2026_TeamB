@@ -6,7 +6,7 @@ extends CharacterBody2D
 @export var gravity = 2000
 @onready var animations: AnimatedSprite2D = $AnimatedSprite2D
 
-enum State{IDLE_RIGHT, WALK_RIGHT, WALK_LEFT, JUMP_RIGHT, DOWN_RIGHT}
+enum State{IDLE_RIGHT, IDLE_LEFT, WALK_RIGHT, WALK_LEFT, JUMP_RIGHT, JUMP_LEFT, DOWN_RIGHT, DOWN_LEFT}
 var current_state: State = State.IDLE_RIGHT
 
 var air_jumps = 1
@@ -18,17 +18,24 @@ func _physics_process(delta: float) -> void:
 	update_animation()
 	move_and_slide()
 
-func handle_input() -> void:
+func handle_input() -> void: ##Jumping and air jumping code
 	if Global.canPlay:
 		if Input.is_action_just_pressed("ui_accept") and is_on_floor():
 			velocity.y = jump_speed
-			current_state = State.JUMP_RIGHT
-			
+			if current_state == State.IDLE_RIGHT or current_state == State.WALK_RIGHT:
+				current_state = State.JUMP_RIGHT
+			if current_state == State.IDLE_LEFT or current_state == State.WALK_LEFT:
+				current_state = State.JUMP_LEFT
+		
 		if Input.is_action_just_pressed("ui_accept") and not is_on_floor() and air_jumps != 0:
 			velocity.y = jump_speed
-			current_state = State.JUMP_RIGHT
 			air_jumps = air_jumps - 1
+			if current_state == State.JUMP_RIGHT or current_state == State.DOWN_RIGHT:
+				current_state = State.JUMP_RIGHT
 			
+			if current_state == State.JUMP_LEFT or current_state == State.DOWN_LEFT:
+				current_state = State.JUMP_LEFT
+		
 		var direction = Input.get_axis("ui_left", "ui_right")
 			
 		if direction == 0:
@@ -45,30 +52,65 @@ func update_movement(delta: float) -> void:
 
 func update_states() -> void:
 	match current_state:
+		##Idle right to walk
 		State.IDLE_RIGHT when velocity.x > 0:
 			current_state = State.WALK_RIGHT
 		State.IDLE_RIGHT when velocity.x < 0:
 			current_state = State.WALK_LEFT
 		
+		##Idle left to walk
+		State.IDLE_LEFT when velocity.x > 0:
+			current_state = State.WALK_RIGHT
+		State.IDLE_LEFT when velocity.x < 0:
+			current_state = State.WALK_LEFT
+		
+		##walk to idle
 		State.WALK_RIGHT when velocity.x == 0:
 			current_state = State.IDLE_RIGHT
 		State.WALK_LEFT when velocity.x == 0:
-			current_state = State.IDLE_RIGHT ##change this when idle to the left comes out
+			current_state = State.IDLE_LEFT
  		
-		State.JUMP_RIGHT when velocity.y > 0:
+		##Jump right to fall
+		State.JUMP_RIGHT when velocity.y > 0 and velocity.x > 0:
 			current_state = State.DOWN_RIGHT
-		#State.JUMP when velocity.x < 0: ENABLE WHEN LEFT JUMP COMES OUT
-			#current_state = State.JUMP_LEFT
+		State.JUMP_RIGHT when velocity.y > 0 and velocity.x < 0:
+			current_state = State.DOWN_LEFT
 		
+		##jump left to fall
+		State.JUMP_LEFT when velocity.y > 0 and velocity.x > 0:
+			current_state = State.DOWN_RIGHT
+		State.JUMP_LEFT when velocity.y > 0 and velocity.x < 0:
+			current_state = State.DOWN_LEFT
+		
+		##Fall right to idle and walk
 		State.DOWN_RIGHT when is_on_floor():
 			if velocity.x == 0:
 				current_state = State.IDLE_RIGHT
-			else:
-				current_state = State.WALK_RIGHT 
-		State.DOWN_RIGHT when is_on_floor():
+			if velocity.x > 0:
+				current_state = State.WALK_RIGHT
+			if velocity.x < 0:
+				current_state = State.WALK_LEFT
+		
+		##Fall left to idle and walk
+		State.DOWN_LEFT when is_on_floor():
 			if velocity.x == 0:
-				current_state = State.IDLE_RIGHT
-	
+				current_state = State.IDLE_LEFT
+			if velocity.x > 0:
+				current_state = State.WALK_RIGHT
+			if velocity.x < 0:
+				current_state = State.WALK_LEFT
+		
+		##Jump to walk
+		#State.JUMP_RIGHT when is_on_floor():
+		#	if velocity.x == 0:
+		#		current_state = State.IDLE_RIGHT
+		#	else:
+		#		current_state = State.WALK_RIGHT 
+		#State.JUMP_LEFT when is_on_floor():
+		#	if velocity.x == 0:
+		#		current_state = State.IDLE_LEFT
+		#	else:
+		#		current_state = State.WALK_LEFT
 
 func update_animation() -> void:
 	#if velocity.x != 0:
@@ -76,7 +118,11 @@ func update_animation() -> void:
 	
 	match current_state:
 		State.IDLE_RIGHT: animations.play("idle right")
-		State.WALK_RIGHT: animations.play("walk right")
+		State.IDLE_LEFT: animations.play("idle left")
 		State.WALK_LEFT: animations.play("walk left")
+		State.WALK_RIGHT: animations.play("walk right")
 		State.JUMP_RIGHT: animations.play("jump right")
+		State.JUMP_LEFT: animations.play("jump left")
 		State.DOWN_RIGHT: animations.play ("down right")
+		State.DOWN_LEFT: animations.play("down left")
+		
