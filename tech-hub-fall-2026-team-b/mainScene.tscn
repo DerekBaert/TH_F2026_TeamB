@@ -94,14 +94,8 @@ scale = Vector2(0.31999022, 7.600001)
 position = Vector2(3964.9998, 118)
 scale = Vector2(0.31999022, 8.839999)
 
-<<<<<<< HEAD
-[node name="StaticBody2D13" parent="." unique_id=1662745061 instance=ExtResource("2_g4qto")]
-position = Vector2(3817, 724)
-scale = Vector2(1.24, 0.32)
-=======
 [node name="enemypathing" parent="." unique_id=1192370659 instance=ExtResource("7_we1jl")]
 position = Vector2(1658, 484)
 
 [node name="enemypathing2" parent="." unique_id=515603325 instance=ExtResource("8_bnlnp")]
 position = Vector2(3322, 905)
->>>>>>> 3f9cf79900f7958e6c898bc3584b7b40bc5ac80c
