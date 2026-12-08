@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://cvqlsxj4demv4"]
+
+[ext_resource type="PackedScene" uid="uid://cnjra42iweruo" path="res://enemydeath.tscn" id="1_08fde"]
+[ext_resource type="Script" uid="uid://eblt0umry6l" path="res://enemy.gd" id="2_why0p"]
+
+[sub_resource type="Curve2D" id="Curve2D_7dm0k"]
+_data = {
+"points": PackedVector2Array(0, 0, 0, 0, 201, 109, 0, 0, 0, 0, 697, 107, 0, 0, 0, 0, 206, 113, 0, 0, 0, 0, 203, 112, 0, 0, 0, 0, 201, 109)
+}
+point_count = 5
+
+[node name="enemypathing" type="Node2D" unique_id=1192370659]
+
+[node name="MobPath" type="Path2D" parent="." unique_id=1791787188]
+position = Vector2(-187, -104)
+curve = SubResource("Curve2D_7dm0k")
+
+[node name="MobFollow" type="PathFollow2D" parent="MobPath" unique_id=1066269573]
+position = Vector2(201, 109)
+rotates = false
+
+[node name="EnemyDeath" parent="MobPath/MobFollow" unique_id=1113334124 instance=ExtResource("1_08fde")]
+position = Vector2(0, 1)
+script = ExtResource("2_why0p")

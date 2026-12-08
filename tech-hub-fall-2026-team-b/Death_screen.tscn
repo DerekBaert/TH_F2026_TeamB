@@ -21,7 +21,7 @@ anti_aliasing_size = 1.727
 
 [node name="Control" type="CanvasLayer" unique_id=1075207816]
 
-[node name="DeathScreen" type="Control" parent="." unique_id=1928983037]
+[node name="DeathScreen" type="Control" parent="." unique_id=1928983037 groups=["DeathScreen"]]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0

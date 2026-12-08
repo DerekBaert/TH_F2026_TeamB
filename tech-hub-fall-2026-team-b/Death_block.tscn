@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://ssyss6rfe5bc"]
 
-[ext_resource type="Script" uid="uid://bva1ncsmnab03" path="res://death_block2.gd" id="1_40v15"]
+[ext_resource type="Script" uid="uid://bva1ncsmnab03" path="res://death_block.gd" id="1_40v15"]
 [ext_resource type="Texture2D" uid="uid://iwoclsrj47jh" path="res://yellow-triangle-geometric-shape-vector_53876-175072.png" id="1_u4t4y"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_nvc0l"]
