@@ -3,6 +3,7 @@
 [ext_resource type="Script" uid="uid://bjuubb5bnqpp7" path="res://main_scene.gd" id="1_hr5et"]
 [ext_resource type="PackedScene" uid="uid://l1tkpso8ihsc" path="res://player1.tscn" id="1_iwpey"]
 [ext_resource type="PackedScene" uid="uid://dw2unhagx4m7y" path="res://Platform.tscn" id="2_g4qto"]
+[ext_resource type="PackedScene" uid="uid://k1fnyskiam22" path="res://bench.tscn" id="2_we1jl"]
 [ext_resource type="PackedScene" uid="uid://cxxxla4m00a78" path="res://Death_screen.tscn" id="4_2qqqv"]
 [ext_resource type="PackedScene" uid="uid://by626866erlfs" path="res://Pause_menu.tscn" id="4_61od6"]
 [ext_resource type="PackedScene" uid="uid://ssyss6rfe5bc" path="res://Death_block.tscn" id="5_6mfv6"]
@@ -18,6 +19,9 @@ scale = Vector2(2.3199997, 1)
 size_flags_horizontal = 4
 size_flags_vertical = 4
 color = Color(0.47506863, 0.42142898, 0.8847918, 1)
+
+[node name="Bench" parent="." unique_id=1162495787 instance=ExtResource("2_we1jl")]
+position = Vector2(3584, 922)
 
 [node name="CharacterBody2D" parent="." unique_id=1050940561 instance=ExtResource("1_iwpey")]
 position = Vector2(957, 900)
