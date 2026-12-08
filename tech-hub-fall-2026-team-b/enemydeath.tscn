@@ -1,0 +1,20 @@
+[gd_scene format=3 uid="uid://cnjra42iweruo"]
+
+[ext_resource type="Texture2D" uid="uid://cs4h1s00w330m" path="res://Tatum's Folder/icon2.svg" id="1_ic06v"]
+[ext_resource type="Script" uid="uid://bva1ncsmnab03" path="res://death_block.gd" id="2_govvg"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_qi18i"]
+size = Vector2(142, 118)
+
+[node name="EnemyDeath" type="RigidBody2D" unique_id=1113334124]
+
+[node name="Icon2" type="Sprite2D" parent="." unique_id=836862119]
+texture = ExtResource("1_ic06v")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=39752043]
+script = ExtResource("2_govvg")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=999054306]
+shape = SubResource("RectangleShape2D_qi18i")
+
+[connection signal="body_entered" from="Area2D" to="Area2D" method="_on_body_entered"]
