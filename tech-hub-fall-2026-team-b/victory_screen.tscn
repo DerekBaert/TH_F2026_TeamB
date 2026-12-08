@@ -34,7 +34,7 @@ text = "you win"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="Button" type="Button" parent="." unique_id=1349439411]
+[node name="run it back" type="Button" parent="." unique_id=1349439411]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.372
@@ -48,7 +48,7 @@ offset_bottom = 11.47998
 theme_override_font_sizes/font_size = 25
 text = "Run it Back?"
 
-[node name="Button2" type="Button" parent="." unique_id=899209474]
+[node name="back to menu" type="Button" parent="." unique_id=899209474]
 layout_mode = 1
 anchors_preset = -1
 anchor_left = 0.377
@@ -61,5 +61,5 @@ offset_right = -1.8400879
 offset_bottom = 20.599915
 text = "Back to Menu"
 
-[connection signal="pressed" from="Button" to="." method="on_run_it_back_pressed"]
-[connection signal="pressed" from="Button2" to="." method="_on_back_to_menu_pressed"]
+[connection signal="pressed" from="run it back" to="." method="on_run_it_back_pressed"]
+[connection signal="pressed" from="back to menu" to="." method="_on_back_to_menu_pressed"]
