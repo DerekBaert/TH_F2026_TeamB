@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b8whfl1rrjm60"]
 
+[ext_resource type="Script" uid="uid://cdrhlx7futaq1" path="res://settings.gd" id="1_bvb5x"]
+
 [node name="Control" type="Control" unique_id=720787141]
 layout_mode = 3
 anchors_preset = 15
@@ -7,6 +9,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_bvb5x")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=40495417]
 layout_mode = 1
@@ -30,3 +33,19 @@ custom_step = 1000.0
 
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=762841756]
 layout_mode = 2
+
+[node name="Button" type="Button" parent="." unique_id=72251624]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.388
+anchor_top = 0.652
+anchor_right = 0.623
+anchor_bottom = 0.76000005
+offset_left = -13.960022
+offset_top = -2.1600342
+offset_right = -14.160034
+offset_bottom = 7.199951
+theme_override_font_sizes/font_size = 50
+text = "Shoo, under matinence."
+
+[connection signal="pressed" from="Button" to="." method="on_return_pressed"]

@@ -16,10 +16,10 @@ layout_mode = 1
 anchors_preset = -1
 anchor_right = 1.0
 anchor_bottom = 0.99700004
-offset_left = 45.0
-offset_top = 6.0
-offset_right = 45.0
-offset_bottom = 6.23999
+offset_left = -3.0
+offset_top = -2.0
+offset_right = -3.0
+offset_bottom = -1.7600098
 
 [node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=805679572]
 layout_mode = 1
@@ -71,5 +71,20 @@ offset_bottom = 2.5999146
 theme_override_font_sizes/font_size = 30
 text = "Back to Roost?"
 
+[node name="SeeMakers" type="Button" parent="." unique_id=796314090]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.404
+anchor_top = 0.605
+anchor_right = 0.605
+anchor_bottom = 0.68
+offset_left = -0.6800537
+offset_top = -0.4000244
+offset_right = 0.39990234
+offset_bottom = -0.4000244
+theme_override_font_sizes/font_size = 30
+text = "See the Makers?"
+
 [connection signal="pressed" from="run it back" to="." method="on_run_it_back_pressed"]
 [connection signal="pressed" from="back to menu" to="." method="_on_back_to_menu_pressed"]
+[connection signal="pressed" from="SeeMakers" to="." method="_on_see_makers_pressed"]
