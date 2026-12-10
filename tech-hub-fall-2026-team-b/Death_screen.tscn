@@ -63,7 +63,7 @@ theme_override_constants/shadow_offset_y = 12
 theme_override_constants/outline_size = 34
 theme_override_fonts/font = ExtResource("1_owtx6")
 theme_override_font_sizes/font_size = 150
-text = "Game over"
+text = "You're Plucked"
 horizontal_alignment = 1
 
 [node name="Button" type="Button" parent="DeathScreen/VBoxContainer" unique_id=853784070]

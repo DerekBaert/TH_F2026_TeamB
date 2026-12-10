@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://ofk1i3n0ifd1"]
 
+[ext_resource type="Script" uid="uid://bsr7t08en1u54" path="res://credits.gd" id="1_ynf4x"]
+
 [node name="Control" type="Control" unique_id=1758373886]
 layout_mode = 3
 anchors_preset = 15
@@ -7,3 +9,44 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+script = ExtResource("1_ynf4x")
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1505964897]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.0020833334
+anchor_top = -0.0055555557
+anchor_right = 0.9984375
+anchor_bottom = 0.6944444
+theme_override_font_sizes/normal_font_size = 45
+theme_override_font_sizes/bold_font_size = 47
+bbcode_enabled = true
+text = "Note: This is just a palceholder thingy.
+
+
+[color=lightslategray]Concept by: [color=hotpink][b]Casey Boughen[/b][/color]
+
+Game art by: [color=hotpink][b]Casey Boughen[/b][/color], [b][color=darkolivegreen]Tatum Keeper[/color][/b], and [b][color=lime]Serenity Bridges[/color][/b]
+
+Code by: [b]Artur Synchuk[/b], [b]Kaleb Alexander[/b]  [color=crimson][font_size=5], and Jack Ventnor.[/font_size] [/color] [/color] "
+horizontal_alignment = 1
+vertical_alignment = 1
+metadata/_edit_use_anchors_ = true
+
+[node name="ReturnButton" type="Button" parent="." unique_id=2085772610]
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -91.0
+offset_top = 336.0
+offset_right = 209.0
+offset_bottom = 411.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 25
+text = "Go back to the Menu?"
+
+[connection signal="pressed" from="ReturnButton" to="." method="_on_return_button_pressed"]
