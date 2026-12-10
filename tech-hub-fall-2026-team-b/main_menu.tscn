@@ -20,6 +20,22 @@ shadow_size = 21
 shadow_offset = Vector2(-5, 10)
 anti_aliasing_size = 1.727
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0.9764706, 0.6313726, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fu7sn"]
 bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
 border_width_left = 5
@@ -90,13 +106,198 @@ _data = {
 &"mouse hovered": SubResource("Animation_jix8l")
 }
 
+[sub_resource type="Animation" id="Animation_qe12f"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 439)]
+}
+
+[sub_resource type="Animation" id="Animation_8qtwp"]
+resource_name = "mouse exited"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.2, 1),
+"update": 0,
+"values": [Vector2(80, 439), Vector2(40, 439)]
+}
+
 [sub_resource type="Animation" id="Animation_nlkkf"]
 resource_name = "mouse hovered"
 length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.2, 1),
+"update": 0,
+"values": [Vector2(40, 439), Vector2(80, 439)]
+}
 
 [sub_resource type="AnimationLibrary" id="AnimationLibrary_qe12f"]
 _data = {
+&"RESET": SubResource("Animation_qe12f"),
+&"mouse exited": SubResource("Animation_8qtwp"),
 &"mouse hovered": SubResource("Animation_nlkkf")
+}
+
+[sub_resource type="Animation" id="Animation_dy7ct"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 542)]
+}
+
+[sub_resource type="Animation" id="Animation_0o4t1"]
+resource_name = "mouse exited"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.2, 1),
+"update": 0,
+"values": [Vector2(80, 542), Vector2(40, 542)]
+}
+
+[sub_resource type="Animation" id="Animation_0k4wn"]
+resource_name = "mouse hovered"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.2, 1),
+"update": 0,
+"values": [Vector2(40, 542), Vector2(80, 542)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_j5v2v"]
+_data = {
+&"RESET": SubResource("Animation_dy7ct"),
+&"mouse exited": SubResource("Animation_0o4t1"),
+&"mouse hovered": SubResource("Animation_0k4wn")
+}
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_glbon"]
+bg_color = Color(0.43396148, 0, 0.0528218, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_nlkkf"]
+bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_width_left = 15
+border_width_top = 30
+border_width_right = 15
+border_width_bottom = 30
+border_color = Color(1, 0, 0, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="Animation" id="Animation_iotk1"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector2(40, 645)]
+}
+
+[sub_resource type="Animation" id="Animation_w44g7"]
+resource_name = "mouse exited"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.2, 1),
+"update": 0,
+"values": [Vector2(80, 645), Vector2(40, 645)]
+}
+
+[sub_resource type="Animation" id="Animation_cm266"]
+resource_name = "mouse hovered"
+length = 0.4
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 0.4),
+"transitions": PackedFloat32Array(0.2, 1),
+"update": 0,
+"values": [Vector2(40, 645), Vector2(80, 645)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_g8g3n"]
+_data = {
+&"RESET": SubResource("Animation_iotk1"),
+&"mouse exited": SubResource("Animation_w44g7"),
+&"mouse hovered": SubResource("Animation_cm266")
 }
 
 [node name="MainMenu" type="Control" unique_id=1269233718]
@@ -147,12 +348,14 @@ offset_right = 404.0
 offset_bottom = 435.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("3_fu7sn")
 theme_override_font_sizes/font_size = 53
 theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
 theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
 text = "Start game"
 
@@ -168,12 +371,14 @@ offset_right = 404.0
 offset_bottom = 538.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("3_fu7sn")
 theme_override_font_sizes/font_size = 53
 theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
 theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
 text = "Options"
 
@@ -188,16 +393,19 @@ offset_right = 404.0
 offset_bottom = 641.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("3_fu7sn")
 theme_override_font_sizes/font_size = 53
 theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
 theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
 text = "Credits"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Button3" unique_id=1415462104]
+libraries/ = SubResource("AnimationLibrary_j5v2v")
 
 [node name="Button4" type="Button" parent="." unique_id=1947720620]
 layout_mode = 0
@@ -207,20 +415,29 @@ offset_right = 404.0
 offset_bottom = 744.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0, 0, 0, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("3_fu7sn")
 theme_override_font_sizes/font_size = 53
 theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
-theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_glbon")
+theme_override_styles/hover = SubResource("StyleBoxFlat_nlkkf")
 text = "Close game"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Button4" unique_id=293071886]
+libraries/ = SubResource("AnimationLibrary_g8g3n")
 
 [connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
 [connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]
 [connection signal="pressed" from="Button" to="." method="_on_start_pressed"]
+[connection signal="mouse_entered" from="Button2" to="." method="_on_button_2_mouse_entered"]
+[connection signal="mouse_exited" from="Button2" to="." method="_on_button_2_mouse_exited"]
 [connection signal="pressed" from="Button2" to="." method="_on_settings_pressed"]
+[connection signal="mouse_entered" from="Button3" to="." method="_on_button_3_mouse_entered"]
+[connection signal="mouse_exited" from="Button3" to="." method="_on_button_3_mouse_exited"]
 [connection signal="pressed" from="Button3" to="." method="_on_credits_pressed"]
+[connection signal="mouse_entered" from="Button4" to="." method="_on_button_4_mouse_entered"]
+[connection signal="mouse_exited" from="Button4" to="." method="_on_button_4_mouse_exited"]
 [connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]
