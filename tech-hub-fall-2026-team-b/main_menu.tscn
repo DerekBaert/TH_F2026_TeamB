@@ -1,8 +1,12 @@
 [gd_scene format=3 uid="uid://wnblqw44roj0"]
 
 [ext_resource type="Script" uid="uid://k0hfgh1oj4kh" path="res://main_menu.gd" id="1_7vrkn"]
-[ext_resource type="Texture2D" uid="uid://bifinptwthtqm" path="res://icon.svg" id="2_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://d305pbxo5capc" path="res://art/title base.png" id="2_fu7sn"]
 [ext_resource type="FontFile" uid="uid://dfba0bxbmk2gh" path="res://Funny PERSONAL USE ONLY!.ttf" id="3_fu7sn"]
+[ext_resource type="Texture2D" uid="uid://jvffuur02o3k" path="res://art/Feather button.png" id="4_qe12f"]
+[ext_resource type="Texture2D" uid="uid://bmo03ev57mdqg" path="res://art/Stick button.png" id="5_8qtwp"]
+[ext_resource type="Texture2D" uid="uid://c8p7b72mf3mx6" path="res://art/Can button.png" id="6_dy7ct"]
+[ext_resource type="Texture2D" uid="uid://nyn61rknmdye" path="res://art/Cup button.png" id="7_0o4t1"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
 bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
@@ -121,12 +125,13 @@ layout_mode = 1
 anchors_preset = 5
 anchor_left = 0.5
 anchor_right = 0.5
-offset_left = -889.0
-offset_top = 109.0
-offset_right = -477.0
-offset_bottom = 284.0
+offset_left = -940.0
+offset_top = -109.0
+offset_right = -93.0
+offset_bottom = 683.0
 grow_horizontal = 2
 texture = ExtResource("2_fu7sn")
+expand_mode = 1
 
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=291466711]
 layout_mode = 1
@@ -160,12 +165,17 @@ text = "Start game"
 root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_glbon")
 
+[node name="FeatherButton" type="Sprite2D" parent="Button" unique_id=326710466]
+position = Vector2(415, 275)
+scale = Vector2(0.834, 0.83599997)
+texture = ExtResource("4_qe12f")
+
 [node name="Button2" type="Button" parent="." unique_id=2116937637]
 layout_mode = 0
-offset_left = 40.0
-offset_top = 439.0
-offset_right = 404.0
-offset_bottom = 538.0
+offset_left = 58.0
+offset_top = 538.0
+offset_right = 422.0
+offset_bottom = 637.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
@@ -180,12 +190,16 @@ text = "Options"
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Button2" unique_id=1824878915]
 libraries/ = SubResource("AnimationLibrary_qe12f")
 
+[node name="StickButton" type="Sprite2D" parent="Button2" unique_id=160086483]
+position = Vector2(504, 163)
+texture = ExtResource("5_8qtwp")
+
 [node name="Button3" type="Button" parent="." unique_id=1636904589]
 layout_mode = 0
-offset_left = 40.0
-offset_top = 542.0
-offset_right = 404.0
-offset_bottom = 641.0
+offset_left = 51.0
+offset_top = 678.0
+offset_right = 415.0
+offset_bottom = 777.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
@@ -199,12 +213,17 @@ text = "Credits"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Button3" unique_id=1415462104]
 
+[node name="CanButton" type="Sprite2D" parent="Button3" unique_id=991654122]
+position = Vector2(345, 1)
+scale = Vector2(0.838, 0.844)
+texture = ExtResource("6_dy7ct")
+
 [node name="Button4" type="Button" parent="." unique_id=1947720620]
 layout_mode = 0
-offset_left = 40.0
-offset_top = 645.0
-offset_right = 404.0
-offset_bottom = 744.0
+offset_left = 56.0
+offset_top = 846.0
+offset_right = 420.0
+offset_bottom = 945.0
 size_flags_vertical = 3
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
 theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
@@ -218,10 +237,15 @@ text = "Close game"
 
 [node name="AnimationPlayer" type="AnimationPlayer" parent="Button4" unique_id=293071886]
 
+[node name="CupButton" type="Sprite2D" parent="Button4" unique_id=746844223]
+position = Vector2(365, -190)
+scale = Vector2(0.871, 0.874)
+texture = ExtResource("7_0o4t1")
+
 [connection signal="mouse_entered" from="Button" to="." method="_on_button_mouse_entered"]
 [connection signal="mouse_exited" from="Button" to="." method="_on_button_mouse_exited"]
-[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button" to="." method="_on_start_pressed"]
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
 [connection signal="pressed" from="Button2" to="." method="_on_settings_pressed"]
 [connection signal="pressed" from="Button3" to="." method="_on_credits_pressed"]
 [connection signal="pressed" from="Button4" to="." method="_on_button_4_pressed"]

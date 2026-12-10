@@ -167,41 +167,6 @@ animations = [{
 }, {
 "frames": [{
 "duration": 1.0,
-"texture": ExtResource("36_vd45i")
-}, {
-"duration": 1.0,
-"texture": ExtResource("37_dr7xk")
-}, {
-"duration": 1.0,
-"texture": ExtResource("38_ljox6")
-}, {
-"duration": 1.0,
-"texture": ExtResource("39_dqdcp")
-}, {
-"duration": 1.0,
-"texture": ExtResource("40_en44a")
-}, {
-"duration": 1.0,
-"texture": ExtResource("41_lwewr")
-}, {
-"duration": 1.0,
-"texture": ExtResource("42_d1cif")
-}, {
-"duration": 1.0,
-"texture": ExtResource("43_li25h")
-}, {
-"duration": 1.0,
-"texture": ExtResource("44_d0l1w")
-}, {
-"duration": 1.0,
-"texture": ExtResource("45_1beeh")
-}],
-"loop": 1,
-"name": &"idle left",
-"speed": 5.0
-}, {
-"frames": [{
-"duration": 1.0,
 "texture": ExtResource("7_iifsr")
 }, {
 "duration": 1.0,
@@ -235,8 +200,43 @@ animations = [{
 "texture": ExtResource("28_5xd74")
 }],
 "loop": 1,
-"name": &"idle right",
+"name": &"idle ",
 "speed": 11.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("36_vd45i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("37_dr7xk")
+}, {
+"duration": 1.0,
+"texture": ExtResource("38_ljox6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("39_dqdcp")
+}, {
+"duration": 1.0,
+"texture": ExtResource("40_en44a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("41_lwewr")
+}, {
+"duration": 1.0,
+"texture": ExtResource("42_d1cif")
+}, {
+"duration": 1.0,
+"texture": ExtResource("43_li25h")
+}, {
+"duration": 1.0,
+"texture": ExtResource("44_d0l1w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("45_1beeh")
+}],
+"loop": 1,
+"name": &"idle left",
+"speed": 5.0
 }, {
 "frames": [{
 "duration": 1.0,
@@ -342,8 +342,8 @@ shape = SubResource("RectangleShape2D_s33xd")
 position = Vector2(-102, -168.99998)
 scale = Vector2(0.7, 0.7)
 sprite_frames = SubResource("SpriteFrames_73gdl")
-animation = &"idle right"
-frame_progress = 0.13279203
+animation = &"idle "
+frame_progress = 0.4250107
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1661089027]
 position = Vector2(0, 541)
