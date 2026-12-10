@@ -1,0 +1,75 @@
+[gd_scene format=3 uid="uid://kubrtch4kf6r"]
+
+[ext_resource type="Script" uid="uid://dy2pil80pw6o4" path="res://victoryscript.gd" id="1_rbj82"]
+
+[node name="VictoryScreen" type="Control" unique_id=2105290766]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_rbj82")
+
+[node name="Panel" type="Panel" parent="." unique_id=875088444]
+layout_mode = 1
+anchors_preset = -1
+anchor_right = 1.0
+anchor_bottom = 0.99700004
+offset_left = 45.0
+offset_top = 6.0
+offset_right = 45.0
+offset_bottom = 6.23999
+
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=805679572]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.34
+anchor_top = 0.178
+anchor_right = 0.656
+anchor_bottom = 0.324
+offset_left = 7.200012
+offset_top = -15.2400055
+offset_right = 0.47998047
+offset_bottom = 0.07998657
+theme_override_font_sizes/normal_font_size = 47
+theme_override_font_sizes/bold_italics_font_size = 43
+theme_override_font_sizes/italics_font_size = 50
+bbcode_enabled = true
+text = "Impeckably C[i]ooo[/i]l"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="run it back" type="Button" parent="." unique_id=1349439411]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.39600003
+anchor_top = 0.5
+anchor_right = 0.60400003
+anchor_bottom = 0.56600004
+offset_left = 75.67993
+offset_top = 22.0
+offset_right = 75.31995
+offset_bottom = 24.71997
+offset_transform_enabled = true
+offset_transform_position = Vector2(-75, -25)
+offset_transform_visual_only = false
+theme_override_font_sizes/font_size = 30
+text = "Fly Again?"
+
+[node name="back to menu" type="Button" parent="." unique_id=899209474]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 0.40800002
+anchor_top = 0.726
+anchor_right = 0.59400004
+anchor_bottom = 0.80500007
+offset_left = -0.3600464
+offset_top = -0.08001709
+offset_right = -0.48010254
+offset_bottom = 2.5999146
+theme_override_font_sizes/font_size = 30
+text = "Back to Roost?"
+
+[connection signal="pressed" from="run it back" to="." method="on_run_it_back_pressed"]
+[connection signal="pressed" from="back to menu" to="." method="_on_back_to_menu_pressed"]
