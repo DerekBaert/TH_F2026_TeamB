@@ -200,7 +200,7 @@ animations = [{
 "texture": ExtResource("28_5xd74")
 }],
 "loop": 1,
-"name": &"idle ",
+"name": &"idle",
 "speed": 11.0
 }, {
 "frames": [{
@@ -342,8 +342,7 @@ shape = SubResource("RectangleShape2D_s33xd")
 position = Vector2(-102, -168.99998)
 scale = Vector2(0.7, 0.7)
 sprite_frames = SubResource("SpriteFrames_73gdl")
-animation = &"idle "
-frame_progress = 0.4250107
+animation = &"idle"
 
 [node name="Camera2D" type="Camera2D" parent="." unique_id=1661089027]
 position = Vector2(0, 541)

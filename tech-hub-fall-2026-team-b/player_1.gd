@@ -75,4 +75,4 @@ func update_animation() -> void:
 		State.WALK_RIGHT: animations.play("walk right")
 		State.WALK_LEFT: animations.play("walk left")
 		State.JUMP: animations.play("jump")
-		State.DOWN: animations.play ("down")
+		State.DOWN: animations.play ("down right")
