@@ -1,6 +1,55 @@
 [gd_scene format=3 uid="uid://b8whfl1rrjm60"]
 
 [ext_resource type="Script" uid="uid://cdrhlx7futaq1" path="res://settings.gd" id="1_bvb5x"]
+[ext_resource type="FontFile" uid="uid://dfba0bxbmk2gh" path="res://Funny PERSONAL USE ONLY!.ttf" id="2_2fv1l"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7vrkn"]
+bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.96862745, 0.29803923, 0.023529412, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jix8l"]
+bg_color = Color(0.9764706, 0.6313726, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fu7sn"]
+bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.003921569, 0.4509804, 1, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
 
 [node name="Control" type="Control" unique_id=720787141]
 layout_mode = 3
@@ -18,34 +67,42 @@ anchor_left = 0.5
 anchor_top = 0.5
 anchor_right = 0.5
 anchor_bottom = 0.5
-offset_left = -135.0
-offset_top = -101.0
-offset_right = 135.0
-offset_bottom = 101.0
+offset_left = -591.0
+offset_top = -327.0
+offset_right = 592.0
+offset_bottom = 172.0
 grow_horizontal = 2
 grow_vertical = 2
 alignment = 1
 
-[node name="HScrollBar" type="HScrollBar" parent="VBoxContainer" unique_id=1292073668]
-layout_mode = 2
-step = 1.0
-custom_step = 1000.0
-
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=762841756]
 layout_mode = 2
+theme_override_colors/font_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.10980392, 0.48235294, 0.90588236, 1)
+theme_override_constants/shadow_offset_x = -12
+theme_override_constants/shadow_offset_y = 12
+theme_override_constants/outline_size = 34
+theme_override_fonts/font = ExtResource("2_2fv1l")
+theme_override_font_sizes/font_size = 150
+text = "Options coming soon"
 
 [node name="Button" type="Button" parent="." unique_id=72251624]
-layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.388
-anchor_top = 0.652
-anchor_right = 0.623
-anchor_bottom = 0.76000005
-offset_left = -13.960022
-offset_top = -2.1600342
-offset_right = -14.160034
-offset_bottom = 7.199951
-theme_override_font_sizes/font_size = 50
-text = "Shoo, under matinence."
+layout_mode = 0
+offset_left = 368.5
+offset_top = 589.5
+offset_right = 1551.5
+offset_bottom = 688.5
+theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("2_2fv1l")
+theme_override_font_sizes/font_size = 53
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+text = "Back to menu"
 
 [connection signal="pressed" from="Button" to="." method="on_return_pressed"]

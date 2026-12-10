@@ -38,7 +38,6 @@ func _on_button_3_mouse_exited() -> void:
 
 func _on_button_4_mouse_entered() -> void:
 	$Button4/AnimationPlayer.play("mouse hovered")
-	custom_font.outline_color = Color.DARK_RED
 func _on_button_4_mouse_exited() -> void:
 	$Button4/AnimationPlayer.play("mouse exited")
 	
