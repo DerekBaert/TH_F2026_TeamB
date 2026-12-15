@@ -8,29 +8,6 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
-<<<<<<< Updated upstream
-[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=40495417]
-layout_mode = 1
-anchors_preset = -1
-anchor_top = 0.011000001
-anchor_right = 1.0
-anchor_bottom = 0.9850001
-offset_left = 2.0
-offset_top = 0.11999893
-offset_right = 6.0
-offset_bottom = 12.199951
-grow_horizontal = 2
-grow_vertical = 2
-alignment = 1
-
-[node name="HScrollBar" type="HScrollBar" parent="VBoxContainer" unique_id=1292073668]
-layout_mode = 2
-step = 1.0
-custom_step = 1000.0
-
-[node name="Label" type="Label" parent="VBoxContainer" unique_id=762841756]
-layout_mode = 2
-=======
 [node name="Label2" type="Label" parent="." unique_id=716133101]
 layout_mode = 0
 offset_left = 369.0
@@ -83,4 +60,3 @@ theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
 text = "Back to menu"
 
 [connection signal="pressed" from="Button" to="." method="on_return_pressed"]
->>>>>>> Stashed changes
