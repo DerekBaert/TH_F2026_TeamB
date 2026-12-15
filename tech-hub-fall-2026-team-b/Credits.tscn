@@ -11,30 +11,43 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_ynf4x")
 
-[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1505964897]
+[node name="RichTextLabel" type="RichTextLabel" parent="." unique_id=1078356746]
 layout_mode = 1
-anchors_preset = -1
-anchor_left = 0.0020833334
-anchor_top = -0.0055555557
-anchor_right = 0.9984375
-anchor_bottom = 0.6944444
-theme_override_font_sizes/normal_font_size = 45
-theme_override_font_sizes/bold_font_size = 47
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_colors/default_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_outline_color = Color(0.02745098, 0.45882353, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_constants/shadow_outline_size = 1
+theme_override_constants/shadow_offset_x = -12
+theme_override_constants/shadow_offset_y = 12
+theme_override_constants/outline_size = 20
+theme_override_fonts/normal_font = ExtResource("2_4qwwl")
+theme_override_fonts/bold_font = ExtResource("2_4qwwl")
+theme_override_font_sizes/normal_font_size = 80
+theme_override_font_sizes/bold_font_size = 150
 bbcode_enabled = true
-text = "Note: This is just a palceholder thingy.
+text = "Game concept by [color=f9bc2c][outline_color=f75509]Casey Boughen[/outline_color][/color]
 
+[b]Game artists:[/b]
+[color=f9bc2c][outline_color=f75509]Casey Boughen
+Tatum Keeper
+Serenity Bridges[/outline_color][/color]
 
-[color=lightslategray]Concept by: [color=hotpink][b]Casey Boughen[/b][/color]
-
-Game art by: [color=hotpink][b]Casey Boughen[/b][/color], [b][color=darkolivegreen]Tatum Keeper[/color][/b], and [b][color=lime]Serenity Bridges[/color][/b]
-
-Code by: [b]Artur Synchuk[/b], [b]Kaleb Alexander[/b]  [color=crimson][font_size=5], and Jack Ventnor.[/font_size] [/color] [/color] "
+[b]Coders:[/b]
+[color=f9bc2c][outline_color=f75509]Artur Synchuk
+Kaleb Alexander
+Jack Ventnor[/outline_color][/color]"
 horizontal_alignment = 1
-vertical_alignment = 1
-metadata/_edit_use_anchors_ = true
 
 [node name="ReturnButton" type="Button" parent="." unique_id=2085772610]
 layout_mode = 1
+<<<<<<< Updated upstream
 anchors_preset = 8
 anchor_left = 0.5
 anchor_top = 0.5
@@ -48,5 +61,29 @@ grow_horizontal = 2
 grow_vertical = 2
 theme_override_font_sizes/font_size = 25
 text = "Go back to the Menu?"
+=======
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -458.0
+offset_top = -156.0
+offset_right = -58.0
+offset_bottom = -57.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("2_4qwwl")
+theme_override_font_sizes/font_size = 53
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+text = "Back to menu"
+>>>>>>> Stashed changes
 
 [connection signal="pressed" from="ReturnButton" to="." method="_on_return_button_pressed"]

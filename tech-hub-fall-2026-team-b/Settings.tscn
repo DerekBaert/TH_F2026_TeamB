@@ -8,6 +8,7 @@ anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
 
+<<<<<<< Updated upstream
 [node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=40495417]
 layout_mode = 1
 anchors_preset = -1
@@ -29,3 +30,57 @@ custom_step = 1000.0
 
 [node name="Label" type="Label" parent="VBoxContainer" unique_id=762841756]
 layout_mode = 2
+=======
+[node name="Label2" type="Label" parent="." unique_id=716133101]
+layout_mode = 0
+offset_left = 369.0
+offset_top = 514.0
+offset_right = 1552.0
+offset_bottom = 543.0
+theme_override_colors/font_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.10980392, 0.48235294, 0.90588236, 1)
+theme_override_constants/shadow_offset_x = -4
+theme_override_constants/shadow_offset_y = 3
+theme_override_constants/outline_size = 10
+theme_override_fonts/font = ExtResource("2_2fv1l")
+theme_override_font_sizes/font_size = 22
+text = "Probably never"
+horizontal_alignment = 1
+
+[node name="Label" type="Label" parent="." unique_id=762841756]
+layout_mode = 0
+offset_left = 369.0
+offset_top = 349.0
+offset_right = 1552.0
+offset_bottom = 543.0
+theme_override_colors/font_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.10980392, 0.48235294, 0.90588236, 1)
+theme_override_constants/shadow_offset_x = -12
+theme_override_constants/shadow_offset_y = 12
+theme_override_constants/outline_size = 34
+theme_override_fonts/font = ExtResource("2_2fv1l")
+theme_override_font_sizes/font_size = 150
+text = "Options coming soon"
+
+[node name="Button" type="Button" parent="." unique_id=72251624]
+layout_mode = 0
+offset_left = 368.5
+offset_top = 589.5
+offset_right = 1551.5
+offset_bottom = 688.5
+theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
+theme_override_constants/outline_size = 18
+theme_override_fonts/font = ExtResource("2_2fv1l")
+theme_override_font_sizes/font_size = 53
+theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+text = "Back to menu"
+
+[connection signal="pressed" from="Button" to="." method="on_return_pressed"]
+>>>>>>> Stashed changes
