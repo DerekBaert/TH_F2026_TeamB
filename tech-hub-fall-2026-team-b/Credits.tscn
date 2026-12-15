@@ -1,6 +1,55 @@
 [gd_scene format=3 uid="uid://ofk1i3n0ifd1"]
 
 [ext_resource type="Script" uid="uid://bsr7t08en1u54" path="res://credits.gd" id="1_ynf4x"]
+[ext_resource type="FontFile" uid="uid://dfba0bxbmk2gh" path="res://Funny PERSONAL USE ONLY!.ttf" id="2_4qwwl"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bvb5x"]
+bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.96862745, 0.29803923, 0.023529412, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2fv1l"]
+bg_color = Color(0.96862745, 0.60784316, 0.023529412, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mx4kw"]
+bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0.50980395, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
 
 [node name="Control" type="Control" unique_id=1758373886]
 layout_mode = 3
@@ -47,21 +96,6 @@ horizontal_alignment = 1
 
 [node name="ReturnButton" type="Button" parent="." unique_id=2085772610]
 layout_mode = 1
-<<<<<<< Updated upstream
-anchors_preset = 8
-anchor_left = 0.5
-anchor_top = 0.5
-anchor_right = 0.5
-anchor_bottom = 0.5
-offset_left = -91.0
-offset_top = 336.0
-offset_right = 209.0
-offset_bottom = 411.0
-grow_horizontal = 2
-grow_vertical = 2
-theme_override_font_sizes/font_size = 25
-text = "Go back to the Menu?"
-=======
 anchors_preset = 3
 anchor_left = 1.0
 anchor_top = 1.0
@@ -80,10 +114,9 @@ theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("2_4qwwl")
 theme_override_font_sizes/font_size = 53
-theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
-theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
+theme_override_styles/normal = SubResource("StyleBoxFlat_bvb5x")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2fv1l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mx4kw")
 text = "Back to menu"
->>>>>>> Stashed changes
 
 [connection signal="pressed" from="ReturnButton" to="." method="_on_return_button_pressed"]

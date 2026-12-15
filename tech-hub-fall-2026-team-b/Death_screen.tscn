@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://bpsx6wxbwyayn" path="res://death_screen.gd" id="1_3ldu8"]
 [ext_resource type="FontFile" uid="uid://dfba0bxbmk2gh" path="res://Funny PERSONAL USE ONLY!.ttf" id="1_owtx6"]
 
-[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_owtx6"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bvb5x"]
 bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
 border_width_left = 5
 border_width_top = 15
@@ -19,7 +19,39 @@ shadow_size = 21
 shadow_offset = Vector2(-5, 10)
 anti_aliasing_size = 1.727
 
-[node name="Control" type="CanvasLayer" unique_id=1075207816]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2fv1l"]
+bg_color = Color(0.96862745, 0.60784316, 0.023529412, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_mx4kw"]
+bg_color = Color(0.9764706, 0.7372549, 0.17254902, 1)
+border_width_left = 5
+border_width_top = 15
+border_width_right = 5
+border_width_bottom = 15
+border_color = Color(0.9764706, 0.50980395, 0.17254902, 1)
+border_blend = true
+corner_radius_top_left = 42
+corner_radius_top_right = 42
+corner_radius_bottom_right = 42
+corner_radius_bottom_left = 42
+shadow_size = 21
+shadow_offset = Vector2(-5, 10)
+anti_aliasing_size = 1.727
+
+[node name="Control2" type="CanvasLayer" unique_id=1075207816]
 
 [node name="DeathScreen" type="Control" parent="." unique_id=1928983037]
 layout_mode = 3
@@ -69,21 +101,29 @@ horizontal_alignment = 1
 [node name="Button" type="Button" parent="DeathScreen/VBoxContainer" unique_id=853784070]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("1_owtx6")
 theme_override_font_sizes/font_size = 53
-theme_override_styles/normal = SubResource("StyleBoxFlat_owtx6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_bvb5x")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2fv1l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mx4kw")
 text = "Retry"
 
 [node name="Button2" type="Button" parent="DeathScreen/VBoxContainer" unique_id=1239429113]
 layout_mode = 2
 theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
+theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
+theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
 theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
 theme_override_constants/outline_size = 18
 theme_override_fonts/font = ExtResource("1_owtx6")
 theme_override_font_sizes/font_size = 53
-theme_override_styles/normal = SubResource("StyleBoxFlat_owtx6")
+theme_override_styles/normal = SubResource("StyleBoxFlat_bvb5x")
+theme_override_styles/pressed = SubResource("StyleBoxFlat_2fv1l")
+theme_override_styles/hover = SubResource("StyleBoxFlat_mx4kw")
 text = "Quit"
 
 [connection signal="pressed" from="DeathScreen/VBoxContainer/Button" to="DeathScreen" method="_on_button_pressed"]
