@@ -9,9 +9,11 @@ size = Vector2(142, 118)
 [node name="EnemyDeath" type="RigidBody2D" unique_id=1113334124]
 
 [node name="Icon2" type="Sprite2D" parent="." unique_id=836862119]
+modulate = Color(0.7658456, 0.1250095, 1.00111965e-05, 1)
 texture = ExtResource("1_ic06v")
 
 [node name="Area2D" type="Area2D" parent="." unique_id=39752043]
+visible = false
 script = ExtResource("2_govvg")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=999054306]
