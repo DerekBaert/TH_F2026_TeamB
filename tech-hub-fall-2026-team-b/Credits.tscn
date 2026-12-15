@@ -35,29 +35,18 @@ metadata/_edit_use_anchors_ = true
 
 [node name="ReturnButton" type="Button" parent="." unique_id=2085772610]
 layout_mode = 1
-
-anchors_preset = 3
-anchor_left = 1.0
-anchor_top = 1.0
-anchor_right = 1.0
-anchor_bottom = 1.0
-offset_left = -458.0
-offset_top = -156.0
-offset_right = -58.0
-offset_bottom = -57.0
-grow_horizontal = 0
-grow_vertical = 0
-theme_override_colors/font_color = Color(0.61478245, 0.61311245, 1, 1)
-theme_override_colors/font_pressed_color = Color(0.6156863, 0.6117647, 1, 1)
-theme_override_colors/font_hover_color = Color(0.6156863, 0.6117647, 1, 1)
-theme_override_colors/font_outline_color = Color(0, 0.4500003, 1, 1)
-theme_override_constants/outline_size = 18
-theme_override_fonts/font = ExtResource("2_4qwwl")
-theme_override_font_sizes/font_size = 53
-theme_override_styles/normal = SubResource("StyleBoxFlat_7vrkn")
-theme_override_styles/pressed = SubResource("StyleBoxFlat_jix8l")
-theme_override_styles/hover = SubResource("StyleBoxFlat_fu7sn")
-text = "Back to menu"
->>>>>>> Stashed changes
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -91.0
+offset_top = 336.0
+offset_right = 209.0
+offset_bottom = 411.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_font_sizes/font_size = 25
+text = "Go back to the Menu?"
 
 [connection signal="pressed" from="ReturnButton" to="." method="_on_return_button_pressed"]
