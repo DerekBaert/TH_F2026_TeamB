@@ -4,6 +4,7 @@ extends Node2D
 
 func _ready():
 	pause_menu.visible = false
+	$Control2.visible = false
 
 func _process(_delta):
 	if Input.is_action_just_pressed("Esc"):

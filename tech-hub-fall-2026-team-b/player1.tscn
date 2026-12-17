@@ -342,7 +342,13 @@ animations = [{
 script = ExtResource("1_3odsw")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1584729693]
-scale = Vector2(15.61, 15.61)
+position = Vector2(-7.6293945e-06, -1.5258789e-05)
+scale = Vector2(15.609998, 15.609998)
+shape = SubResource("RectangleShape2D_s33xd")
+
+[node name="Area2D" type="Area2D" parent="CollisionShape2D" unique_id=1202240933]
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="CollisionShape2D/Area2D" unique_id=1021476612]
 shape = SubResource("RectangleShape2D_s33xd")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=2108369409]
