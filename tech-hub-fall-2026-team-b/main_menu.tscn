@@ -166,7 +166,7 @@ root_node = NodePath("../..")
 libraries/ = SubResource("AnimationLibrary_glbon")
 
 [node name="FeatherButton" type="Sprite2D" parent="Button" unique_id=326710466]
-position = Vector2(415, 275)
+position = Vector2(415, 279)
 scale = Vector2(0.834, 0.83599997)
 texture = ExtResource("4_qe12f")
 

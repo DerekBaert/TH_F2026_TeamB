@@ -122,3 +122,6 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_r8dr5")
 theme_override_styles/pressed = SubResource("StyleBoxFlat_rax26")
 theme_override_styles/hover = SubResource("StyleBoxFlat_ik8t4")
 text = "Quit"
+
+[connection signal="pressed" from="VBoxContainer/Button" to="." method="_on_run_it_back_pressed"]
+[connection signal="pressed" from="VBoxContainer/Button2" to="." method="_on_back_to_menu_pressed"]

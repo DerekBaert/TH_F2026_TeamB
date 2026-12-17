@@ -90,8 +90,7 @@ Serenity Bridges[/outline_color][/color]
 
 [b]Coders:[/b]
 [color=f9bc2c][outline_color=f75509]Artur Synchuk
-Kaleb Alexander
-Jack Ventnor[/outline_color][/color]"
+Kaleb Alexander[/outline_color][/color][font_size=1]Jack Ventnor"
 horizontal_alignment = 1
 
 [node name="ReturnButton" type="Button" parent="." unique_id=2085772610]
